@@ -75,3 +75,44 @@ Developed as a Full Stack E-commerce project using modern web technologies.
 **Mohamed Mhaouch**
 
 - GitHub: [mhaouchmohamed](https://github.com/mhaouchmohamed)
+
+---
+
+## Screenshots
+
+### Homepage
+![Homepage](docs/screenshots/homepage.png)
+
+### Categories
+![Categories](docs/screenshots/categorypage.png)
+
+### Products
+![Products](docs/screenshots/products.png)
+
+
+### Product Details
+![Product Details](docs/screenshots/product-details.png)
+
+### Shopping Cart
+![Shopping Cart](docs/screenshots/cart.png)
+
+### Checkout
+![Checkout](docs/screenshots/checkout.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+![Admin Dashboard](docs/screenshots/admin-dashboard2.png)
+
+
+### Admin Products
+![Admin Products](docs/screenshots/admin-products.png)
+![Admin Products](docs/screenshots/admin-products2.png)
+
+### Admin Orders
+![Admin Orders](docs/screenshots/admin-orders.png)
+
+### Admin Categories
+![Admin Categories](docs/screenshots/catégoriesadmin.png)
+
+### Admin Inventaire
+![Admin Inventaire](docs/screenshots/inventaire.png)
