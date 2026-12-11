@@ -33,7 +33,9 @@ function HomePage() {
           onError={(event) => {
             event.currentTarget.style.display = 'none'
           }}
-          className="absolute inset-0 -z-10 h-full w-full object-cover opacity-60"
+          
+          className="absolute inset-0 -z-10 h-full w-full object-cover object-[65%_center] opacity-60 sm:object-center"
+
         />
         <div className="absolute inset-0 -z-10 bg-linear-to-r from-ink/80 via-ink/40 to-transparent" />
 
